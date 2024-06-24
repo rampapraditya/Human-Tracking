@@ -27,7 +27,8 @@ volPer = 0
 while True:
     success, img = cap.read()
     img = detector.findHands(img)
-    lmList = detector.findPosition(img, draw=False)
+    lmListtemp = detector.findPosition(img, draw=False)
+    lmList = lmListtemp[0]
     if len(lmList) != 0:
         # print(lmList[4], lmList[8])
 
@@ -51,11 +52,11 @@ while True:
         # hand range 27 - 247
         # volume range -96 - 0
 
-        vol = np.interp(length, [27, 247], [minVol, maxVol])
+        vol = np.interp(length, [17, 180], [minVol, maxVol])
         # menghitung ukuran bar
-        volBar = np.interp(length, [27, 247], [400, 150])
+        volBar = np.interp(length, [17, 180], [400, 150])
         # menghitung presentasi volume
-        volPer = np.interp(length, [27, 247], [0, 100])
+        volPer = np.interp(length, [17, 180], [0, 100])
         volume.SetMasterVolumeLevel(vol, None)
 
         if length < 50:
