@@ -27,8 +27,8 @@ volPer = 0
 while True:
     success, img = cap.read()
     img = detector.findHands(img)
-    lmListtemp = detector.findPosition(img, draw=False)
-    lmList = lmListtemp[0]
+    lmList_temp = detector.findPosition(img, draw=False)
+    lmList = lmList_temp[0]
     if len(lmList) != 0:
         # print(lmList[4], lmList[8])
 
