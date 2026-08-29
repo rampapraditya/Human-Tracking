@@ -1,5 +1,7 @@
-## Bahasa
-### 1. Python Flask
+# Belajar MediaPipe
+
+Repositori ini dibuat khusus sebagai tempat dokumentasi dan latihan untuk mempelajari **MediaPipe**, *framework open-source* dari Google yang digunakan untuk membangun solusi *machine learning* berbasis visi komputer (*computer vision*) secara *real-time*.
+
 
 ## Setup Virtual Environment
 
