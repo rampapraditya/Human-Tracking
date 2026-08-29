@@ -70,10 +70,10 @@ while True:
             cv2.line(img, (x4, y4), (x8, y8), (255, 0, 255), 3)
 
             # 1. Hitung jarak nyata cubitan jari saat ini (Piksel berubah-ubah)
-            jarak_cubitan = math.hypot(x8 - x4, y8 - y4)
+            jarak_cubitan = np.hypot(x8 - x4, y8 - y4)
             
             # 2. Hitung jarak tulang telapak tangan saat ini (Sebagai dinamo kalibrasi jarak layar)
-            jarak_referensi_telapak = math.hypot(x9 - x0, y9 - y0)
+            jarak_referensi_telapak = np.hypot(x9 - x0, y9 - y0)
             
             # Mencegah pembagian dengan angka nol jika tangan mendadak glitch
             if jarak_referensi_telapak == 0: 
